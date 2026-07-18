@@ -1,0 +1,9 @@
+Commands:
+openssl dgst -md5 hash.txt
+openssl dgst -sha1 hash.txt
+openssl dgst -sha256 hash.txt
+
+Hashes:
+MD5= 8fac159c2855586529d58a6aa614107f
+SHA1= 833da47f88a05fe6b4c9484ed684afd3f8995727
+SHA2-256= 1cb5ee74db19d06057cf02031ae7465f4864faf320273baae6cef2532e3836af

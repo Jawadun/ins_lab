@@ -1,0 +1,17 @@
+Command: openssl dgst -md5 -hmac "secretkey" hash.txt
+keys and HMAC:
+abc: 794484ea03251ae70a68d76e4823f644
+JaWad: f6f0a7a46b03540f4acf6a73d98b4016
+aQuickBrownFoxJumpsOverSleepingDog: 245bdfffdc5de4f00655a454c3e8acf0
+
+Command: openssl dgst -sha1 -hmac "secretkey" hash.txt
+keys and HMAC:
+secretkey: 9887aef36d45eb8798fa5f928771ef441d87c73d
+abc: 0dae8d8c0ece6e47f8cbb0c067438dfdb44344b9
+2bornot2bThatistheQuestion: 99bd3762b8d89118fc96438cd982a7b5000a49b7
+
+Command: openssl dgst -sha256 -hmac "secretkey" hash.txt
+keys and HMAC:
+abc: 2b44b6dfb7359cda8bb918104b03ebdf6450a25ccce666b5acf04f931cc460cc
+1candOthisalltheda@: 4d634f452354d70d7afb471fc4ddf2eb8afbd6ba09a39c467cc526b53e0d91ef
+Jawadunnoor:  c529c990a2cdfe5ec7838d8d952c1a497d95aa38b187814992c35c50d83d680b
