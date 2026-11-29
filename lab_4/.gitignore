@@ -1,0 +1,10 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Keep generated benchmark results
+# Keep generated lab output and keys for local use
